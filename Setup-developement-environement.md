@@ -11,7 +11,7 @@
 1. Install **Python**: `sudo dnf install python3 python3-pip` or `sudo apt install python3 python3-pip`
 2. Install some pacakges: `pip3 install requests howdoi setuptools wheel twine --user`
 
-# Nodejs / Vscodehttps://code.visualstudio.com/
+# Nodejs / Vscode
 1. Install nodejs: `sudo dnf isntall nodejs npm` or `sudo apt install nodejs npm`
 2. Install yarn: `sudo npm install -g yarn`
 3. Follow instructions from [official website](https://code.visualstudio.com/) to install vscode
